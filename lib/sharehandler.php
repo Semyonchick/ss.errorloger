@@ -20,6 +20,7 @@ final class ShareHandler
     header('Content-Type: text/html; charset=UTF-8');
     header('X-Robots-Tag: noindex, nofollow, noarchive');
     header('Referrer-Policy: no-referrer');
+    header('Cache-Control: private, no-store');
     header("Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'");
     if (!in_array($request->getRequestMethod(), ['GET', 'HEAD'], true) || !ShareLink::validate($match[1])) {
       http_response_code(404);
