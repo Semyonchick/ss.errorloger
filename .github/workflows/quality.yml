@@ -41,4 +41,6 @@ jobs:
         with:
           name: ss.errorloger-marketplace
           path: dist/.last_version.zip
+          include-hidden-files: true
+          if-no-files-found: error
 
